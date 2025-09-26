@@ -1,13 +1,41 @@
-# MyUnslothApp
+# Medical Assistant – Gradio & Unsloth LLM
 
-This is a Gradio web app running the **LLaMA-2-7B Chat model** by **Unsloth**.  
-You can interact with the model in real-time for Q&A, guidance, or experiments.
+**Author:** Sameer Khan  
+**Project:** Medical Assistant using Gradio interface with Unsloth LLaMA model  
 
-## Features
-- Easy-to-use Gradio interface
-- Runs locally or on GPU-enabled environments
-- Lightweight 4-bit model using QLoRA (via Unsloth)
+---
 
-## Requirements
-Python 3.12+ with the following libraries:
+## 🔹 Overview
 
+This project is a **medical assistant chatbot** built using:
+
+- **Unsloth LLaMA model** for local AI inference  
+- **Gradio** for web interface  
+- **Python** for backend logic  
+- **Colab Notebook** for interactive demo and experimentation  
+
+The assistant can provide **medical guidance and suggestions**, but it is **not a substitute for real medical advice**.
+
+---
+
+## 🔹 Repository Contents
+
+| File | Description |
+|------|-------------|
+| `app.py` | Main Gradio application for the chatbot |
+| `requirements.txt` | Python dependencies to run the app |
+| `Welcome_To_Colab.ipynb` | Colab notebook to run and test the assistant interactively |
+| `LICENSE` | MIT License |
+| `README.md` | Project documentation |
+
+---
+
+## 🔹 How to Run Locally
+
+> **Note:** Recommended Python version: 3.10 or 3.11  
+> Windows users may need pre-built wheels for some packages (like NumPy or torch).
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/samzayoff/medicalAssistant.git
+cd medicalAssistant
